@@ -8,6 +8,8 @@
 
 Azure Serverless · React 18 · TypeScript · Python 3.12 · Cosmos DB · Blob Storage · Entra External ID
 
+🔗 **웹 바로가기: [crowdcrush.cloudxr.dev](https://crowdcrush.cloudxr.dev/)**
+
 </div>
 
 ---
