@@ -1,9 +1,6 @@
 [submodule "CrowdCrush_Backend"]
 	path = CrowdCrush_Backend
 	url = https://github.com/alpha7179/CrowdCrush_Backend.git
-[submodule "CrowdCrush_Frontend"]
-	path = CrowdCrush_Frontend
-	url = https://github.com/alpha7179/CrowdCrush_Frontend.git
 [submodule "CrowdCrush_Unity"]
 	path = CrowdCrush_Unity
 	url = https://github.com/alpha7179/CrowdCrush_Unity.git
