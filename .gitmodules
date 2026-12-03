@@ -7,3 +7,4 @@
 [submodule "CrowdCrush_Unity"]
 	path = CrowdCrush_Unity
 	url = https://github.com/alpha7179/CrowdCrush_Unity.git
+	branch = BMW-Release/v2.1.1
