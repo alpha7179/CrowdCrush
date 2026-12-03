@@ -183,6 +183,8 @@ CrowdCrush VR 훈련은 인파 밀집 위험이 높은 **도심 축제 거리(ST
 
 ![시스템 아키텍처](.Images/08-architecture.png)
 
+> 원본: [architecture.drawio](.Images/architecture.drawio)
+
 - **프론트엔드 (`Azure Static Web Apps`)**: React SPA 정적 파일 호스팅, `staticwebapp.config.json` 기반 SPA 경로 폴백(`/index.html`), CSP·HSTS 보안 헤더, 사용자 지정 도메인(`crowdcrush.cloudxr.dev`)과 관리형 인증서를 제공합니다.
 - **서버리스 백엔드 (`Azure Functions · Python 3.12`)**: `routePrefix: ""` 설정으로 API 경로(`/sessions`, `/web/v1/...`)를 유지하는 HTTP 트리거와 매일 이용 통계를 집계하는 Timer 트리거로 구성합니다.
 - **데이터 · 보안 (`Cosmos DB · Blob Storage · Key Vault`)**: 서비스 핵심 데이터는 Cosmos DB 6개 컨테이너에, 원본 로그는 Blob Storage에 보관합니다. API 키와 앱 공유 비밀값은 Key Vault 참조로만 주입하며, Cosmos DB에는 연결 문자열 없이 **Managed Identity + RBAC**로 접근합니다.
